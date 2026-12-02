@@ -1,0 +1,8 @@
+{
+  "impact": "Checkout was down for 20 minutes.",
+  "internal_names": [
+    "db-prod-3",
+    "10.0.0.8"
+  ],
+  "note": "Checkout was down for 20 minutes. We have recovered."
+}
